@@ -2,7 +2,7 @@
 
 Make sure Docker is running, by starting the app if necessary. 
 
-If necessary, sign into docker with "cosadmin"/"cos.magic.12"
+If necessary, sign into docker with "cosadmin" (Look up password in lastpass)
 
 Verify that docker is running. 
 
